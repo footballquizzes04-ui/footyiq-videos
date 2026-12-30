@@ -9,7 +9,7 @@ This folder is the toolkit for Rhys's YouTube history channel **You Back Then** 
 - Upload to **YouTube only** (no TikTok or Instagram).
 
 ## Before every upload: check the channel
-Call Windsor `get_connectors` for `youtube` and use the account listed for footballquizzes04@gmail.com. Then `get_data` (connector `youtube`, that account, fields `channel_title`, `date_preset` `last_7dT`). **Only upload if `channel_title` is "You Back Then".** If it says anything else (on 30 Dec it said "footyiq40"), don't upload. Log it, push, and tell Rhys to reconnect at https://onboard.windsor.ai?datasource=youtube and pick the You Back Then channel (it may show as a Brand Account). If the account id has changed, update it here.
+Windsor has two YouTube accounts. **You Back Then is account `302046` (taylor4rhys@gmail.com).** Account 300143 (footballquizzes04@gmail.com) is the old footyiq40 channel: never upload there. Call `get_connectors` for `youtube`, then `get_data` (connector `youtube`, accounts [the id], fields `channel_title`, `date_preset` `last_7dT`). **Only upload if `channel_title` is "You Back Then".** If no connected account gives that title, don't upload. Log it, push, and tell Rhys to reconnect at https://onboard.windsor.ai?datasource=youtube and pick the You Back Then channel. If the account id has changed, update it here.
 
 ## Setup (every run starts fresh)
 1. Clone this repo, `cd history`, run `bash setup.sh` (installs, downloads the voice, builds fonts and maps; about 2 minutes). It should end with `SETUP OK`.
@@ -53,7 +53,7 @@ Call Windsor `get_connectors` for `youtube` and use the account listed for footb
 10. **Weekly review (every run):** pull last week's numbers with Windsor `get_data` (connector `youtube`, fields `video_title`, `published_at`, `views`, `engaged_views`, `average_view_percentage`, `average_view_duration`, `likes`, `comments`, `shares`, `subscribers_gained`, `date_preset` `last_30dT`). Add a short dated note to "What's working" below: which hooks and topics did best, and one change to try. Benchmarks: Shorts 60%+ average viewed is decent, 70-90% is strong, over 100% means replays; long videos about 30-40% average viewed and 60%+ still watching at 30 seconds. Judge Shorts by engaged views, not the public view count.
 
 ## What's working (update weekly)
-- 30 Dec 2026: no data yet for the history uploads on the connected channel. Old football Shorts here got about 900-1,200 views at 45-56% average viewed.
+- 30 Dec 2026: the first four uploads (16-17 Dec, posted by hand) have 1-2 views each and 1 subscriber. They're too new and too few to judge. The old Footy IQ football Shorts got about 900-1,200 views at 45-56% average viewed, so the format can reach people.
 
 ## Choosing facts
 - Surprising, specific and checkable. A number or comparison people can picture.
