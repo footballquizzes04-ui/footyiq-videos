@@ -1,0 +1,153 @@
+{
+ "next_pt": 33,
+ "account_id": "_000t_FdlLvgdT55MAvAXikhOLs57KORowgo",
+ "account_name": "KeepItSortedGB",
+ "ai_label": true,
+ "done_clubs": [
+  "Man United",
+  "Wrexham",
+  "Leicester",
+  "Stoke",
+  "Blackburn",
+  "Portsmouth",
+  "Nottingham Forest",
+  "Leeds",
+  "Sunderland",
+  "Brentford",
+  "Bournemouth",
+  "Luton",
+  "Notts County",
+  "Oxford United",
+  "Stockport",
+  "Plymouth",
+  "Cardiff",
+  "Hull",
+  "Birmingham",
+  "Derby",
+  "Coventry",
+  "Liverpool",
+  "Man City",
+  "Bath City",
+  "Eastbourne Borough",
+  "Yeovil",
+  "Blackpool",
+  "Wigan",
+  "Preston",
+  "West Ham",
+  "Newcastle",
+  "Aston Villa",
+  "Rochdale",
+  "Tranmere",
+  "Bury",
+  "Middlesbrough",
+  "Port Vale",
+  "Ipswich",
+  "Chelsea",
+  "Arsenal",
+  "Brighton",
+  "Crawley",
+  "Worthing",
+  "Bristol City",
+  "Burnley",
+  "Wolves",
+  "Ebbsfleet",
+  "Dagenham & Redbridge",
+  "Southend",
+  "Bradford City",
+  "Charlton",
+  "Swindon",
+  "Spurs",
+  "Barrow",
+  "Burton Albion",
+  "Chesterfield",
+  "FC Halifax Town",
+  "AFC Fylde",
+  "Salisbury",
+  "Barnet",
+  "Bristol Rovers",
+  "Bolton",
+  "Southampton",
+  "Swansea",
+  "Torquay",
+  "Shepton Mallet",
+  "Bromley",
+  "Sutton United",
+  "Dover Athletic",
+  "Scunthorpe",
+  "Rotherham",
+  "Lincoln City",
+  "Northampton",
+  "Oldham",
+  "York City",
+  "Accrington Stanley",
+  "Cambridge United",
+  "Mansfield",
+  "Stevenage",
+  "AFC Wimbledon",
+  "Watford",
+  "Gillingham"
+ ],
+ "open_requests": [
+  "Millwall",
+  "Macclesfield",
+  "Rugby Town (we replied 'Will do!' twice)",
+  "Guiseley",
+  "Kendal Town",
+  "Newark",
+  "Coalville Town",
+  "Ramsgate",
+  "Sutton Coldfield Town",
+  "Chippenham Town",
+  "Redditch United (no verifiable seasons found 23 Dec)"
+ ],
+ "recent_looks": [
+  {
+   "bg": [
+    18,
+    8,
+    10
+   ],
+   "pill": [
+    255,
+    170,
+    170
+   ]
+  },
+  {
+   "bg": [
+    20,
+    14,
+    8
+   ],
+   "pill": [
+    255,
+    180,
+    120
+   ]
+  },
+  {
+   "bg": [
+    8,
+    16,
+    10
+   ],
+   "pill": [
+    255,
+    225,
+    140
+   ]
+  }
+ ],
+ "log": [
+  {
+   "date": "2026-12-25",
+   "pt": 32,
+   "clubs": [
+    "Watford",
+    "Gillingham",
+    "Crawley"
+   ],
+   "posted_by": "Rhys (manual)"
+  }
+ ]
+}
