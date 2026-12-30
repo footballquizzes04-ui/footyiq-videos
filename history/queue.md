@@ -4,8 +4,9 @@ Daily runs take the first unticked Short. The weekly run takes the first unticke
 
 ## Shorts
 - [ ] 31 Dec: Fact. New Year's Eve topic (pick a checkable one)
-- [ ] 1 Jan: D-Day clip: The birthday phone call (Maureen Flavin at Blacksod). End: "full story on the channel"
-- [ ] 2 Jan: Fact (new topic)
+- [x] 30 Dec: D-Day clip: The birthday phone call (Maureen Flavin at Blacksod). Made by Claude, uploaded by Rhys by hand
+- [ ] 1 Jan: Fact. New Year's Day topic (pick a checkable one)
+- 2 Jan (Sat): no Short. The day's one upload is the long video
 - [ ] 3 Jan (Sun): Best clip from the new long video (out at 10am)
 - [ ] 4 Jan: D-Day clip: Rommel went home for his wife's birthday (6 June)
 - [ ] 5 Jan: Clip from the new long video

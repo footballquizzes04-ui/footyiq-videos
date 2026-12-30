@@ -7,3 +7,4 @@
 | 17 Dec 2026 | Short | The first flight was shorter than a jumbo jet's wings | rcF5QtHRq1U | Posted by Rhys |
 | 17 Dec 2026 | Short | D-Day could only happen on 3 days | (on You Back Then) | Posted by Rhys |
 | 30 Dec 2026 | Short | D-Day could only happen on 3 days | w220hF0R3eI | Test upload went to the wrong channel (footyiq40), not You Back Then. Don't reuse this topic. |
+| 30 Dec 2026 | Short | Her birthday weather report changed D-Day | (Rhys uploading by hand) | Windsor daily upload limit hit. Sources: RMetS Weather interview, Irish Times, RTÉ, Irish Examiner |

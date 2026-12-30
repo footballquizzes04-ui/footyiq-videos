@@ -3,8 +3,10 @@
 This folder is the toolkit for Rhys's YouTube history channel **You Back Then** (handle @KeepItSortedGB, the former Footy IQ channel). Scheduled Claude runs follow this file. Rhys has asked for the channel to run fully automatically and for videos to go public with no review (30 Dec 2026). Research behind these rules is in the "Why" notes at the bottom (updated 30 Dec 2026).
 
 ## Schedule
-- **One Short every day, public at 7pm UK.** The daily run makes it earlier in the day and uploads it as private with `publish_at` 19:00 Europe/London, so it goes public by itself.
-- **One long video every week, public on Sunday at 10am UK.** The weekly run makes it on Thursday evening, which leaves time to fix a failed run.
+- **Windsor's trial plan allows only 1 YouTube upload a day** (it resets at midnight Pacific, 8am UK). So:
+- **One Short every day except Saturday, public at 7pm UK.** The daily run (Sun-Fri) makes it earlier in the day and uploads it as private with `publish_at` 19:00 Europe/London, so it goes public by itself.
+- **One long video every week, public on Sunday at 10am UK.** The weekly run makes and uploads it on Saturday morning (after the 8am reset), scheduled for Sunday 10am. Saturday's upload is the long video, so there's no Saturday Short. If Rhys upgrades Windsor, a Saturday Short can come back.
+- If an upload fails with "daily YouTube upload limit", don't retry. Log it, push, and send Rhys the finished file (SendUserFile) with its title, description and tags so he can upload it himself.
 - **Sunday's 7pm Short is a clip from that morning's long video**, so the new video gets a push on day one.
 - Upload to **YouTube only** (no TikTok or Instagram).
 
