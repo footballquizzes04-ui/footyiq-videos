@@ -1,5 +1,5 @@
 {
- "next_pt": 34,
+ "next_pt": 35,
  "account_id": "_000t_FdlLvgdT55MAvAXikhOLs57KORowgo",
  "account_name": "KeepItSortedGB",
  "ai_label": true,
@@ -88,34 +88,22 @@
   "Gillingham",
   "Millwall",
   "Newport County",
-  "MK Dons"
+  "MK Dons",
+  "Whitby Town",
+  "Guiseley",
+  "Macclesfield"
  ],
  "open_requests": [
-  "Macclesfield",
   "Rugby Town (we replied 'Will do!' twice)",
-  "Guiseley",
-  "Kendal Town",
   "Newark",
   "Coalville Town",
   "Ramsgate",
   "Sutton Coldfield Town",
   "Chippenham Town",
   "Redditch United (no verifiable seasons found 23 Dec)",
-  "Whitby Town"
+  "Kendal Town: no full season record found 30 Dec (Wikipedia gaps); try FCHD"
  ],
  "recent_looks": [
-  {
-   "bg": [
-    20,
-    14,
-    8
-   ],
-   "pill": [
-    255,
-    180,
-    120
-   ]
-  },
   {
    "bg": [
     8,
@@ -138,6 +126,18 @@
     150,
     230,
     220
+   ]
+  },
+  {
+   "bg": [
+    14,
+    8,
+    20
+   ],
+   "pill": [
+    210,
+    180,
+    255
    ]
   }
  ],
@@ -167,6 +167,22 @@
     "7724144544892093206",
     "7724043072237110038"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "evening",
+   "pt": 34,
+   "clubs": [
+    "Whitby Town",
+    "Guiseley",
+    "Macclesfield"
+   ],
+   "result": "POSTED via Windsor 30 Dec ~19:58 (no post id returned)",
+   "caption": "Wound up in 2020\u2026 3 titles in 4 years \ud83d\ude33\ud83d\udd0a wait for Macclesfield \ud83d\udc99 Send this to a Macclesfield fan \ud83d\udc47 Which club next? Follow for Pt 35 \ud83d\udc40 @lockie_zimmy #whitbytown #guiseley #macclesfield #efl #football",
+   "replied_comment_ids": [
+    "7723926145840349954"
+   ],
+   "notes": "Burnley asked once (done club, under 3+ rule). Rugby Town skipped: Midlands leagues clash with northern tier names; still owed."
   }
  ]
 }
