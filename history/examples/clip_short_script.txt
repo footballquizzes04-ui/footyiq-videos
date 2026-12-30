@@ -1,0 +1,15 @@
+#s
+{hook}In the whole of June nineteen forty-four, only three days would work for D-Day.
++0.35
+{tide}To land on the beaches, you needed the tide to be low, around dawn, so the boats could see the obstacles the Germans had planted. {high}Come in at high tide, and they'd be hidden underwater.
++0.35
+{moon}But you also needed a bright moon the night before, for the thousands of men arriving by air.
++0.35
+{cal}Put all of that together, and you're left with just three days: {five}the fifth, {six}the sixth, {seven}and the seventh.
++0.4
+{pick}So Eisenhower picked the fifth. {stops}Then he was told a storm was coming, and he had to call it off.
++0.4
+{miss}If he missed all three, the next chance was two weeks away. {storm}And when that day came, a huge storm hit the Channel.
++0.4
+{gamble}So he gambled on the sixth. {cta}Tap the link for the full story.
++0.9

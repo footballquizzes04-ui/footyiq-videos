@@ -1,0 +1,11 @@
+#s
+{hook}The first plane flight in history was shorter than the wings of a jumbo jet.
++0.35
+{day}On this day in nineteen oh three, Orville Wright took off from a beach in North Carolina, {land}and twelve seconds later, he was back on the ground.
++0.3
+{feet}He'd only flown a hundred and twenty feet. {wing}You could do that from one wingtip of a seven forty-seven, and not even reach the other side.
++0.4
+{age}But here's the mad part. If you'd been ten years old that morning, {old}you'd have been seventy-five when they landed on the Moon.
++0.35
+{piece}And Neil Armstrong had a piece of that first plane with him.
++0.9

@@ -1,0 +1,100 @@
+#open
+{clock}It's a quarter past four in the morning, {date}on the fourth of June, nineteen forty-four. {inv}The biggest seaborne invasion in history is due to start tomorrow, {ships}and some of the ships have already left. {man}Then one man walks into the room, to tell General Eisenhower to stop.
++1.5
+{notgen}He isn't a general. {weatherman}He's a weatherman.
++0.9
+{dday}Two days later, his forecast helps launch D-Day, {great}and it goes down as one of the greatest weather forecasts ever made.
++0.9
+{problem}There's just one problem. {didnt}The weather didn't do what he said it would.
++3.2
+#s2
+{land}To land an army in Normandy, you can't just pick a nice day. {tide}You need the tide to be low, around dawn, so your boats can see the obstacles the Germans have planted on the beach. {high}Come in at high tide, and they're hidden underwater. {moon}And you need a bright moon the night before, for the thousands of men arriving by air.
++0.6
+{cal}Put all of that together, and almost every day in June disappears. {left}You're left with just three: {five}the fifth, {six}the sixth, {seven}and the seventh.
++0.7
+{miss}Miss those, and the tides aren't right again for another two weeks. {nomoon}And by then, the moon's gone.
++0.6
+{men}More than a hundred and fifty thousand men are ready to go, {secret}and you can't ask them to sit still for a fortnight and keep the biggest secret of the war. {pick}So Eisenhower picks the fifth of June, {decent}and now he needs just one more thing: decent weather. {agree}The trouble is, nobody can agree on whether he's going to get it.
++1.2
+#s3
+{stagg}The man who has to tell him is James Stagg, a tall Scotsman from the Met Office. {teams}He doesn't make the forecast on his own. He's got three teams, two British and one American, {one}and it's his job to turn three opinions into one answer.
++0.6
+{usa}The Americans dig through forty years of old weather maps, looking for days that match today, and then they check what happened next. {usago}And they think the fifth looks fine.
++0.5
+{brit}The British teams look out at the Atlantic and see something very different: {line}storms, lined up one behind the other.
++0.7
+{nosat}And remember, this is nineteen forty-four. There are no satellites, and no computers drawing the map for you. {hand}It's all done by hand, from readings phoned in by ships, planes and lonely little weather stations. {split}So one side says go, and the other side says wait.
++0.6
+{ire}And then a report comes in, from a tiny post office on the west coast of Ireland.
++1.2
+#s4
+{maureen}Her name is Maureen Flavin, and it's her twenty-first birthday. {blacksod}She works at Blacksod, right out on the Atlantic edge of Europe, and part of her job is reading the weather instruments. {neutral}Ireland is neutral in the war, but it's quietly sharing its weather reports with Britain.
++0.6
+{baro}At one o'clock in the morning, she checks the barometer, and the pressure is dropping fast. {send}So she sends in the numbers, like she always does, and thinks that's the end of it.
++0.7
+{ring}But then the phone rings. {eng}It's a woman with an English accent, and she says, {pc1}please check. Please repeat.
++0.7
+{check}So Maureen checks, and the numbers are the same. {again}Then the phone rings again. {pc2}Please check. Please repeat. {mistake}By now, she thinks she's made a mistake. {hasnt}She hasn't. She's one of the first people in Europe to see the storm coming.
++0.7
+{nobody}Nobody tells her why it matters, {years}and it's more than ten years before she finds out.
++1.4
+#s5
+{room}Which brings us back to that room, at a quarter past four in the morning. {calm}Outside, it's calm, and the sky is clear. {coming}And Stagg is telling Eisenhower that a storm is on its way.
++0.6
+{chair}Imagine being in that chair. {perfect}You can see perfectly good weather through the window, and you're being asked to stop an invasion.
++0.9
+{stops}Eisenhower stops it, for one day.
++0.9
+{pause}But you can't just press pause on thousands of ships. {convoy}One convoy, a hundred and thirty-eight vessels, never gets the message, {alone}and it carries on towards France, all on its own. {race}Two destroyers and a plane have to race after it, and turn it around.
++0.7
+{night}And that night, the storm arrives, with wind and rain hammering on the windows. {right}Stagg was right.
++0.7
+{bigger}But now there's a much bigger problem. {after}If tomorrow's no good, what about the day after?
++1.2
+#s6
+{ship}Out in the Atlantic, about six hundred miles west of Ireland, a single ship sends in a report. {up}The pressure is going up.
++0.6
+{gap}It's only a small change, but Stagg's team think they can see a gap, a short break between two storms, {cover}and it might just cover the sixth of June.
++0.6
+{goback}So that night, Stagg goes back in, and tells them there's a chance. {enough}It won't be good weather, but it might be good enough.
++0.6
+{goes}If Eisenhower goes, and the gap closes, he could lose his army. {waits}If he waits, he loses the tides, and the moon, and maybe the secret too.
++0.8
+{dawn}Before dawn the next morning, with the wind still howling outside, he makes up his mind. {ok}OK, he says. We'll go.
++1.3
+{note}Later that day, he sits down and writes a note, in case it all goes wrong. {blame}If there's any blame, it says, it is mine alone. {july}He's even put the wrong date on it. It's June, and he's written July.
++1.2
+#s7
+{germ}Across the Channel, the Germans have been watching the weather too, {opp}and they've come to the opposite conclusion. Nobody's going to invade in this.
++0.5
+{war}Some of their commanders head off to a war game, {rommel}and Field Marshal Rommel, the man in charge of defending that coast, goes home to Germany. {shoes}It's his wife's birthday, and he's bought her a pair of shoes.
++0.5
+{bday}Her birthday is the sixth of June.
++1.3
+#s8
+{invade}So the invasion goes ahead, and the weather is rough. {sick}Men are seasick, boats are swamped, {para}and paratroopers come down miles from where they should be. {cloud}But the clouds have lifted, just enough. {ashore}And by the end of the day, the Allies are ashore.
++0.8
+{gotright}So Stagg got it right. {didhe}Didn't he?
++1.4
+#s9
+{pers}In twenty twenty, a Swedish weather expert called Anders Persson went back over the original forecasts, {strange}and he found something strange.
++0.6
+{fc}The forecast said the storm would move away to the north-east, towards Norway, {slide}and calmer air would slide in behind it.
++0.6
+{nothap}That's not what happened. {turn}The storm turned the other way, down into the North Sea, and it stayed there. {never}The calm air never arrived, {wind}and on the beaches, the wind was stronger than they'd been promised.
++0.7
+{lift}The clouds did lift, and that was just enough. {reason}But it wasn't for the reason anybody expected. {answer}They'd got the right answer, from the wrong working out.
++1.1
+{germ2}And it turns out the Germans may not have been as clueless as everyone thought. {codes}Persson thinks they were probably reading the Allies' own coded weather reports, {same}so they could see roughly the same weather. {believe}They just didn't believe anyone would sail in it.
++0.7
+{diff}So maybe the real difference wasn't who had the better forecast. {risk}It was who was willing to take the risk.
++1.4
+#s10
+{last}There's one last thing. {rem}Remember the next set of dates, two weeks later, if Eisenhower had decided to wait?
++0.6
+{june19}On the nineteenth of June, a huge storm hit the Channel, {forty}the kind you'd only expect in summer about once in forty years. {harbour}It lasted for days, and it destroyed one of the two harbours the Allies had built.
++0.8
+{memo}Stagg sent Eisenhower a note to point it out, {scrib}and Eisenhower scribbled his answer on it.
++0.8
+{gods}I thank the gods of war, {went}we went when we did.
++9

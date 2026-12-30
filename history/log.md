@@ -1,0 +1,7 @@
+# Upload log
+
+| Date | Type | Title | Video id | Notes |
+|---|---|---|---|---|
+| 16 Dec 2026 | Long | The D-Day Forecast Was Wrong. It Worked Anyway. | 2adjzskmRmE | Posted by Rhys |
+| 16 Dec 2026 | Short | One weatherman stopped D-Day | 7YI4ELPa3FA | Posted by Rhys |
+| 17 Dec 2026 | Short | The first flight was shorter than a jumbo jet's wings | rcF5QtHRq1U | Posted by Rhys |
