@@ -20,7 +20,7 @@ This folder is the toolkit for Rhys's YouTube history channel **You Back Then** 
 6. Before rendering, preview stills: `PYTHONPATH=tools:job:examples TIMING=job/t.json python3 job/short.py s 1 5 9 ...` (after `python3 tools/voice.py` has made `job/t.json`). Look at `job/sheet.jpg` and fix overlaps, cut-off text and empty frames.
 7. `bash render.sh`. It ends with `RENDER OK`. Look at `job/check.jpg`. Loudness should be about -14 LUFS.
 8. `bash upload.sh job/out.mp4` prints the public URL.
-9. Upload with the Windsor.ai connector: `youtube_upload_video`, account `162366`, `privacy_status` private, `publish_at` today 19:00 Europe/London (with offset), `made_for_kids` false, `category_id` 27 (Education). Title ends with `#Shorts` plus 2 hashtags, under 100 characters. Description: 2-3 sentences, "New history every day on You Back Then.", the sources, "Narrated with an AI voice.", 3 hashtags. 10-16 tags.
+9. Upload with the Windsor.ai connector: `youtube_upload_video`, account `300143`, `privacy_status` private, `publish_at` today 19:00 Europe/London (with offset), `made_for_kids` false, `category_id` 27 (Education). Title ends with `#Shorts` plus 2 hashtags, under 100 characters. Description: 2-3 sentences, "New history every day on You Back Then.", the sources, "Narrated with an AI voice.", 3 hashtags. 10-16 tags.
 10. Add a line to `log.md` (date, title, video id, sources) and tick the item in `queue.md`. Commit and push to `main`.
 
 ## Making the weekly long video (8-12 minutes, 1920x1080)
