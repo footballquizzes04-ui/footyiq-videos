@@ -1,5 +1,5 @@
 {
- "next_pt": 33,
+ "next_pt": 34,
  "account_id": "_000t_FdlLvgdT55MAvAXikhOLs57KORowgo",
  "account_name": "KeepItSortedGB",
  "ai_label": true,
@@ -85,10 +85,12 @@
   "Stevenage",
   "AFC Wimbledon",
   "Watford",
-  "Gillingham"
+  "Gillingham",
+  "Millwall",
+  "Newport County",
+  "MK Dons"
  ],
  "open_requests": [
-  "Millwall",
   "Macclesfield",
   "Rugby Town (we replied 'Will do!' twice)",
   "Guiseley",
@@ -98,21 +100,10 @@
   "Ramsgate",
   "Sutton Coldfield Town",
   "Chippenham Town",
-  "Redditch United (no verifiable seasons found 23 Dec)"
+  "Redditch United (no verifiable seasons found 23 Dec)",
+  "Whitby Town"
  ],
  "recent_looks": [
-  {
-   "bg": [
-    18,
-    8,
-    10
-   ],
-   "pill": [
-    255,
-    170,
-    170
-   ]
-  },
   {
    "bg": [
     20,
@@ -136,6 +127,18 @@
     225,
     140
    ]
+  },
+  {
+   "bg": [
+    6,
+    14,
+    20
+   ],
+   "pill": [
+    150,
+    230,
+    220
+   ]
   }
  ],
  "log": [
@@ -148,6 +151,17 @@
     "Crawley"
    ],
    "posted_by": "Rhys (manual)"
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "afternoon (manual start)",
+   "pt": 33,
+   "clubs": [
+    "Millwall",
+    "Newport County",
+    "MK Dons"
+   ],
+   "result": "NOT POSTED by API: TikTok publishing scope missing. Video sent to Rhys to post by hand."
   }
  ]
 }
