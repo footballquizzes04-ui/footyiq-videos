@@ -3,7 +3,7 @@
 Daily runs take the first unticked Short. The weekly run takes the first unticked long video and refills the Shorts.
 
 ## Shorts
-- [ ] 31 Dec: Fact. New Year's Eve topic (pick a checkable one)
+- [x] 31 Dec: Fact. Britain's 1751 was 282 days long (New Year moved from 25 March). Uploaded, public 7pm
 - [x] 30 Dec: D-Day clip: The birthday phone call (Maureen Flavin at Blacksod). Made by Claude, uploaded by Rhys by hand
 - [ ] 1 Jan: Fact. New Year's Day topic (pick a checkable one)
 - 2 Jan (Sat): no Short. The day's one upload is the long video
