@@ -1,5 +1,5 @@
 {
- "next_pt": 35,
+ "next_pt": 36,
  "account_id": "_000t_FdlLvgdT55MAvAXikhOLs57KORowgo",
  "account_name": "KeepItSortedGB",
  "ai_label": true,
@@ -91,31 +91,19 @@
   "MK Dons",
   "Whitby Town",
   "Guiseley",
-  "Macclesfield"
+  "Macclesfield",
+  "Sutton Coldfield Town",
+  "Chippenham Town",
+  "Coalville Town"
  ],
  "open_requests": [
   "Rugby Town (we replied 'Will do!' twice)",
   "Newark",
-  "Coalville Town",
-  "Ramsgate",
-  "Sutton Coldfield Town",
-  "Chippenham Town",
+  "Ramsgate (all 22 seasons verified 31 Dec from Wikipedia Isthmian/Kent League season tables: 2004 t9 1st, 2005 t8 1st, 2006-08 t7 9/5/22, 2009-18 t8 14/8/11/7/12/21/12/12/16, 2018 t8 11, 2021-24 t8 6/2/2/1, 2025 t7 10; void 2019-20)",
   "Redditch United (no verifiable seasons found 23 Dec)",
   "Kendal Town: no full season record found 30 Dec (Wikipedia gaps); try FCHD"
  ],
  "recent_looks": [
-  {
-   "bg": [
-    8,
-    16,
-    10
-   ],
-   "pill": [
-    255,
-    225,
-    140
-   ]
-  },
   {
    "bg": [
     6,
@@ -138,6 +126,18 @@
     210,
     180,
     255
+   ]
+  },
+  {
+   "bg": [
+    20,
+    12,
+    6
+   ],
+   "pill": [
+    255,
+    190,
+    130
    ]
   }
  ],
@@ -162,7 +162,7 @@
     "MK Dons"
    ],
    "result": "POSTED via Windsor 30 Dec ~15:45 after Rhys reconnected publishing",
-   "caption": "Born in 2004\u2026 promoted in 2026 \ud83d\ude33\ud83d\udd0a wait for MK Dons \ud83e\udd0d Send this to an MK Dons fan \ud83d\udc47 Which club next? Follow for Pt 34 \ud83d\udc40 @chrono1221 @alduckworth #mkdons #newportcounty #millwall #efl #football",
+   "caption": "Born in 2004… promoted in 2026 😳🔊 wait for MK Dons 🤍 Send this to an MK Dons fan 👇 Which club next? Follow for Pt 34 👀 @chrono1221 @alduckworth #mkdons #newportcounty #millwall #efl #football",
    "replied_comment_ids": [
     "7724144544892093206",
     "7724043072237110038"
@@ -178,11 +178,25 @@
     "Macclesfield"
    ],
    "result": "POSTED via Windsor 30 Dec ~19:58 (no post id returned)",
-   "caption": "Wound up in 2020\u2026 3 titles in 4 years \ud83d\ude33\ud83d\udd0a wait for Macclesfield \ud83d\udc99 Send this to a Macclesfield fan \ud83d\udc47 Which club next? Follow for Pt 35 \ud83d\udc40 @lockie_zimmy #whitbytown #guiseley #macclesfield #efl #football",
+   "caption": "Wound up in 2020… 3 titles in 4 years 😳🔊 wait for Macclesfield 💙 Send this to a Macclesfield fan 👇 Which club next? Follow for Pt 35 👀 @lockie_zimmy #whitbytown #guiseley #macclesfield #efl #football",
    "replied_comment_ids": [
     "7723926145840349954"
    ],
    "notes": "Burnley asked once (done club, under 3+ rule). Rugby Town skipped: Midlands leagues clash with northern tier names; still owed."
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "morning",
+   "pt": 35,
+   "clubs": [
+    "Sutton Coldfield Town",
+    "Chippenham Town",
+    "Coalville Town"
+   ],
+   "result": "POSTED via Windsor 31 Dec ~08:10 (no post id returned)",
+   "caption": "2nd in 2023… then 3 tiers down 😳🔊 wait for Coalville Town 🖤 Send this to a Coalville fan 👇 Which club next? Follow for Pt 36 👀 #suttoncoldfield #chippenhamtown #coalvilletown #efl #football",
+   "replied_comment_ids": [],
+   "notes": "Clubs from open_requests; no requester comments in the last 7 days, so no @mentions or replies. New asks this week: Stoke x1 (done club; someone replied 'On it!' on 30 Dec, but it's under the 3+ rule), Burnley x1 (done). Tier 7/8 labelled 'Southern/NPL Premier' and 'Southern/NPL Div One'. 2020-21 left out (void at tiers 6-8), 2019-20 left out at tiers 7-8. Chippenham 2025-26 22nd of 24 from Sports Mole and footballrates (46 games)."
   }
  ]
 }
