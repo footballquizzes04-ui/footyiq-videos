@@ -1,0 +1,362 @@
+{
+ "pt": 37,
+ "region": "north",
+ "low_tiers": [
+  [
+   "Step 3 Premier",
+   22
+  ],
+  [
+   "Step 4 Div One",
+   22
+  ],
+  [
+   "Step 5 leagues",
+   22
+  ],
+  [
+   "Step 6 leagues",
+   22
+  ]
+ ],
+ "hook1": "TIER 8 IN 2025",
+ "hook2": "NL NORTH NOW...",
+ "share": "Send this to a Hednesford fan",
+ "bg": [
+  6,
+  12,
+  24
+ ],
+ "pill": [
+  150,
+  210,
+  255
+ ],
+ "clubs": [
+  {
+   "name": "Hinckley AFC",
+   "col": [
+    255,
+    90,
+    90
+   ],
+   "rows": [
+    [
+     2014,
+     10,
+     3
+    ],
+    [
+     2015,
+     10,
+     5
+    ],
+    [
+     2016,
+     10,
+     2
+    ],
+    [
+     2017,
+     10,
+     6
+    ],
+    [
+     2018,
+     10,
+     16
+    ],
+    [
+     2021,
+     10,
+     2
+    ],
+    [
+     2022,
+     10,
+     3
+    ],
+    [
+     2023,
+     10,
+     1
+    ],
+    [
+     2024,
+     9,
+     9
+    ],
+    [
+     2025,
+     9,
+     11
+    ]
+   ],
+   "notes": {
+    "2014": "2015: first season",
+    "2023": "2024: champions",
+    "2025": "2026: 11th"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hinckley_A.F.C.",
+    "https://hinckleyafc.co.uk/club/history/",
+    "https://leicsfootball.co.uk/united-counties-league-2024-25/",
+    "https://leicsfootball.co.uk/?p=6501"
+   ]
+  },
+  {
+   "name": "Leamington",
+   "col": [
+    255,
+    200,
+    60
+   ],
+   "rows": [
+    [
+     2004,
+     10,
+     1
+    ],
+    [
+     2005,
+     9,
+     5
+    ],
+    [
+     2006,
+     9,
+     1
+    ],
+    [
+     2007,
+     8,
+     2
+    ],
+    [
+     2008,
+     8,
+     1
+    ],
+    [
+     2009,
+     7,
+     10
+    ],
+    [
+     2010,
+     7,
+     5
+    ],
+    [
+     2011,
+     7,
+     7
+    ],
+    [
+     2012,
+     7,
+     1
+    ],
+    [
+     2013,
+     6,
+     13
+    ],
+    [
+     2014,
+     6,
+     21
+    ],
+    [
+     2015,
+     7,
+     5
+    ],
+    [
+     2016,
+     7,
+     2
+    ],
+    [
+     2017,
+     6,
+     19
+    ],
+    [
+     2018,
+     6,
+     13
+    ],
+    [
+     2019,
+     6,
+     18
+    ],
+    [
+     2021,
+     6,
+     15
+    ],
+    [
+     2022,
+     6,
+     22
+    ],
+    [
+     2023,
+     7,
+     3
+    ],
+    [
+     2024,
+     6,
+     16
+    ],
+    [
+     2025,
+     6,
+     24
+    ]
+   ],
+   "notes": {
+    "2004": "2005: champions",
+    "2012": "2013: champions",
+    "2016": "2017: promoted",
+    "2025": "2026: relegated"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Leamington_F.C._seasons",
+    "https://www.sportsmole.co.uk/football/national-league-north/2025-26/table.html"
+   ]
+  },
+  {
+   "name": "Hednesford Town",
+   "col": [
+    150,
+    230,
+    255
+   ],
+   "rows": [
+    [
+     2004,
+     7,
+     4
+    ],
+    [
+     2005,
+     6,
+     22
+    ],
+    [
+     2006,
+     7,
+     7
+    ],
+    [
+     2007,
+     7,
+     8
+    ],
+    [
+     2008,
+     7,
+     8
+    ],
+    [
+     2009,
+     7,
+     4
+    ],
+    [
+     2010,
+     7,
+     2
+    ],
+    [
+     2011,
+     7,
+     5
+    ],
+    [
+     2012,
+     7,
+     2
+    ],
+    [
+     2013,
+     6,
+     4
+    ],
+    [
+     2014,
+     6,
+     8
+    ],
+    [
+     2015,
+     6,
+     21
+    ],
+    [
+     2016,
+     7,
+     15
+    ],
+    [
+     2017,
+     7,
+     16
+    ],
+    [
+     2018,
+     7,
+     13
+    ],
+    [
+     2021,
+     7,
+     9
+    ],
+    [
+     2022,
+     7,
+     20
+    ],
+    [
+     2023,
+     8,
+     19
+    ],
+    [
+     2024,
+     8,
+     2
+    ],
+    [
+     2025,
+     7,
+     2
+    ]
+   ],
+   "notes": {
+    "2005": "2006: relegated",
+    "2023": "2024: 19th, reprieved",
+    "2025": "2026: up to NL North"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hednesford_Town_F.C.",
+    "https://www.fchd.info/lghist/npl2007.htm",
+    "https://en.wikipedia.org/wiki/2007%E2%80%9308_Northern_Premier_League",
+    "https://en.wikipedia.org/wiki/2008%E2%80%9309_Northern_Premier_League",
+    "https://wikiwand.com/en/articles/2014%E2%80%9315_Conference_North",
+    "https://en.wikipedia.org/wiki/2016%E2%80%9317_Northern_Premier_League",
+    "https://en.wikipedia.org/wiki/2017%E2%80%9318_Northern_Premier_League",
+    "https://kwx.liehendr.com/content/wikipedia_en_all_maxi_2024-01/A/2018-19_Northern_Premier_League",
+    "https://southern-football-league.co.uk/news/131495/How-They-Fared-in-202122-Premier-Division-Central",
+    "https://leicsfootball.co.uk/nl-sfl-2022-23/",
+    "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/2023%E2%80%9324_Northern_Premier_League",
+    "https://leicsfootball.co.uk/northern-premier-league-2025-26/"
+   ]
+  }
+ ]
+}

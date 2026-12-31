@@ -1,5 +1,5 @@
 {
- "next_pt": 37,
+ "next_pt": 38,
  "account_id": "_000t_FdlLvgdT55MAvAXikhOLs57KORowgo",
  "account_name": "KeepItSortedGB",
  "ai_label": true,
@@ -97,25 +97,16 @@
   "Coalville Town",
   "Rugby Town",
   "Kendal Town",
-  "Ramsgate"
+  "Ramsgate",
+  "Hinckley AFC",
+  "Leamington",
+  "Hednesford Town"
  ],
  "open_requests": [
   "Newark (Newark Town: all positions found 31 Dec via FCHD/Wikipedia, but tier of CML Premier 2004-08 unconfirmed; 2008-on is fine)",
   "Redditch United (no verifiable seasons found 23 Dec)"
  ],
  "recent_looks": [
-  {
-   "bg": [
-    14,
-    8,
-    20
-   ],
-   "pill": [
-    210,
-    180,
-    255
-   ]
-  },
   {
    "bg": [
     20,
@@ -138,6 +129,18 @@
     170,
     240,
     180
+   ]
+  },
+  {
+   "bg": [
+    6,
+    12,
+    24
+   ],
+   "pill": [
+    150,
+    210,
+    255
    ]
   }
  ],
@@ -213,6 +216,24 @@
     "7725404255689753347"
    ],
    "notes": "Kendal requested by cdowney2011; Rugby Town and Ramsgate from open_requests (Rugby owed since 'Will do!'). Tier labels 'Step 3 Premier'/'Step 4 Div One'/'Step 5 leagues' (clubs across Isthmian/Southern/NPL). 2019-20 and 2020-21 left out (void). Rugby 2025-26 22nd/22 from leicsfootball + Mickleover FC tables (42 games). New asks: none beyond done clubs (Stoke x1, Whitby x2, Burnley x1)."
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "evening",
+   "pt": 37,
+   "clubs": [
+    "Hinckley AFC",
+    "Leamington",
+    "Hednesford Town"
+   ],
+   "result": "POSTED via Windsor 31 Dec ~20:20 (no post id returned)",
+   "caption": "Tier 8 in 2025… NL North now 😳🔊 wait for Hednesford Town 🤍 Send this to a Hednesford fan 👇 Which club next? Follow for Pt 38 👀 @luggynutty @blakers422 @chrono1221 #hinckleyafc #leamington #hednesfordtown #efl #football",
+   "replied_comment_ids": [
+    "7725451802124305174",
+    "7725541840539681558",
+    "7725446529679262486"
+   ],
+   "notes": "All three requested on the Pt 36 video. Hinckley AFC starts 2014-15 (founded 2014). 2019-20/2020-21 left out (void/curtailed; Leamington 2020-21 tier 6 also null and void, 2019-20 tier 6 also left out, as Guiseley in Pt 34). Tier labels Step 3 Premier/Step 4 Div One/Step 5/Step 6 leagues. Leamington 2025-26 24th/24 (Sports Mole, 46 games). Hednesford 2025-26 2nd/21 + play-off winners (leicsfootball, 40 games); Hinckley 2025-26 11th/20 (leicsfootball, 38 games). Hednesford 2024-25 from Wikipedia club text only. New asks: Stockport x1 (done club, under 3+ rule)."
   }
  ]
 }
