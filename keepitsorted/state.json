@@ -1,5 +1,5 @@
 {
- "next_pt": 36,
+ "next_pt": 37,
  "account_id": "_000t_FdlLvgdT55MAvAXikhOLs57KORowgo",
  "account_name": "KeepItSortedGB",
  "ai_label": true,
@@ -94,28 +94,16 @@
   "Macclesfield",
   "Sutton Coldfield Town",
   "Chippenham Town",
-  "Coalville Town"
+  "Coalville Town",
+  "Rugby Town",
+  "Kendal Town",
+  "Ramsgate"
  ],
  "open_requests": [
-  "Rugby Town (we replied 'Will do!' twice)",
-  "Newark",
-  "Ramsgate (all 22 seasons verified 31 Dec from Wikipedia Isthmian/Kent League season tables: 2004 t9 1st, 2005 t8 1st, 2006-08 t7 9/5/22, 2009-18 t8 14/8/11/7/12/21/12/12/16, 2018 t8 11, 2021-24 t8 6/2/2/1, 2025 t7 10; void 2019-20)",
-  "Redditch United (no verifiable seasons found 23 Dec)",
-  "Kendal Town: no full season record found 30 Dec (Wikipedia gaps); try FCHD"
+  "Newark (Newark Town: all positions found 31 Dec via FCHD/Wikipedia, but tier of CML Premier 2004-08 unconfirmed; 2008-on is fine)",
+  "Redditch United (no verifiable seasons found 23 Dec)"
  ],
  "recent_looks": [
-  {
-   "bg": [
-    6,
-    14,
-    20
-   ],
-   "pill": [
-    150,
-    230,
-    220
-   ]
-  },
   {
    "bg": [
     14,
@@ -138,6 +126,18 @@
     255,
     190,
     130
+   ]
+  },
+  {
+   "bg": [
+    8,
+    18,
+    10
+   ],
+   "pill": [
+    170,
+    240,
+    180
    ]
   }
  ],
@@ -197,6 +197,22 @@
    "caption": "2nd in 2023… then 3 tiers down 😳🔊 wait for Coalville Town 🖤 Send this to a Coalville fan 👇 Which club next? Follow for Pt 36 👀 #suttoncoldfield #chippenhamtown #coalvilletown #efl #football",
    "replied_comment_ids": [],
    "notes": "Clubs from open_requests; no requester comments in the last 7 days, so no @mentions or replies. New asks this week: Stoke x1 (done club; someone replied 'On it!' on 30 Dec, but it's under the 3+ rule), Burnley x1 (done). Tier 7/8 labelled 'Southern/NPL Premier' and 'Southern/NPL Div One'. 2020-21 left out (void at tiers 6-8), 2019-20 left out at tiers 7-8. Chippenham 2025-26 22nd of 24 from Sports Mole and footballrates (46 games)."
+  },
+  {
+   "date": "2026-12-31",
+   "slot": "midday",
+   "pt": 36,
+   "clubs": [
+    "Rugby Town",
+    "Kendal Town",
+    "Ramsgate"
+   ],
+   "result": "POSTED via Windsor 31 Dec ~12:30 (no post id returned)",
+   "caption": "Down in 2009… 16 years to get back 😳🔊 wait for Ramsgate ❤️ Send this to a Ramsgate fan 👇 Which club next? Follow for Pt 37 👀 @cdowney2011 #rugbytown #kendaltown #ramsgate #efl #football",
+   "replied_comment_ids": [
+    "7725404255689753347"
+   ],
+   "notes": "Kendal requested by cdowney2011; Rugby Town and Ramsgate from open_requests (Rugby owed since 'Will do!'). Tier labels 'Step 3 Premier'/'Step 4 Div One'/'Step 5 leagues' (clubs across Isthmian/Southern/NPL). 2019-20 and 2020-21 left out (void). Rugby 2025-26 22nd/22 from leicsfootball + Mickleover FC tables (42 games). New asks: none beyond done clubs (Stoke x1, Whitby x2, Burnley x1)."
   }
  ]
 }
