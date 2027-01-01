@@ -9,3 +9,4 @@
 | 30 Dec 2026 | Short | D-Day could only happen on 3 days | w220hF0R3eI | Test upload went to the wrong channel (footyiq40), not You Back Then. Don't reuse this topic. |
 | 30 Dec 2026 | Short | Her birthday weather report changed D-Day | (Rhys uploading by hand) | Windsor daily upload limit hit. Sources: RMetS Weather interview, Irish Times, RTÉ, Irish Examiner |
 | 31 Dec 2026 | Short | Britain's Year 1751 Was Only 282 Days Long | jgch8oMcieY | 44s, scheduled public 19:00 UK. Sources: Calendar (New Style) Act 1750 (legislation.gov.uk / Wikipedia), National Archives blog, History Today, The Conversation |
+| 1 Jan 2027 | Short | Ellis Island's First Immigrant Was a Girl of 17 | igHoy6nOAJI | 55s, scheduled public 19:00 UK. Sources: HISTORY.com, Irish Times, Wikipedia (Annie Moore), Irish Examiner (Cobh statue) |

@@ -5,7 +5,7 @@ Daily runs take the first unticked Short. The weekly run takes the first unticke
 ## Shorts
 - [x] 31 Dec: Fact. Britain's 1751 was 282 days long (New Year moved from 25 March). Uploaded, public 7pm
 - [x] 30 Dec: D-Day clip: The birthday phone call (Maureen Flavin at Blacksod). Made by Claude, uploaded by Rhys by hand
-- [ ] 1 Jan: Fact. New Year's Day topic (pick a checkable one)
+- [x] 1 Jan: Fact. On this day: Annie Moore, first through Ellis Island (1 Jan 1892). Uploaded, public 7pm
 - 2 Jan (Sat): no Short. The day's one upload is the long video
 - [ ] 3 Jan (Sun): Best clip from the new long video (out at 10am)
 - [ ] 4 Jan: D-Day clip: Rommel went home for his wife's birthday (6 June)
