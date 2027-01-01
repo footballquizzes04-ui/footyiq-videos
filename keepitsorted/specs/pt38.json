@@ -1,0 +1,344 @@
+{
+ "pt": 38,
+ "region": "north",
+ "low_tiers": [
+  [
+   "Step 3 Premier",
+   22
+  ],
+  [
+   "Step 4 Div One",
+   22
+  ],
+  [
+   "Step 5 leagues",
+   22
+  ],
+  [
+   "Step 6 leagues",
+   22
+  ],
+  [
+   "Step 7 leagues",
+   22
+  ]
+ ],
+ "hook1": "NON-LEAGUE IN 2019",
+ "hook2": "LEAGUE ONE NOW...",
+ "share": "Send this to a Leyton Orient fan",
+ "bg": [
+  16,
+  8,
+  22
+ ],
+ "pill": [
+  220,
+  180,
+  255
+ ],
+ "clubs": [
+  {
+   "name": "Rugby Borough",
+   "col": [
+    255,
+    200,
+    80
+   ],
+   "rows": [
+    [
+     2018,
+     11,
+     1
+    ],
+    [
+     2021,
+     11,
+     1
+    ],
+    [
+     2022,
+     10,
+     3
+    ],
+    [
+     2023,
+     9,
+     16
+    ],
+    [
+     2024,
+     9,
+     3
+    ],
+    [
+     2025,
+     8,
+     16
+    ]
+   ],
+   "notes": {
+    "2018": "2019: champions",
+    "2024": "2025: up via play-offs",
+    "2025": "2026: 16th"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rugby_Borough_F.C.",
+    "https://en.wikipedia.org/wiki/Leicestershire_Senior_League",
+    "https://leicsfootball.co.uk/?p=2142",
+    "https://en.wikipedia.org/wiki/2022%E2%80%9323_Spartan_South_Midlands_Football_League",
+    "https://leicsfootball.co.uk/united-counties-league-2023-24/",
+    "https://leicsfootball.co.uk/northern-premier-league-2025-26/"
+   ]
+  },
+  {
+   "name": "Bishop Auckland",
+   "col": [
+    120,
+    190,
+    255
+   ],
+   "rows": [
+    [
+     2004,
+     7,
+     19
+    ],
+    [
+     2005,
+     8,
+     22
+    ],
+    [
+     2006,
+     9,
+     16
+    ],
+    [
+     2007,
+     9,
+     20
+    ],
+    [
+     2008,
+     9,
+     18
+    ],
+    [
+     2009,
+     9,
+     13
+    ],
+    [
+     2010,
+     9,
+     14
+    ],
+    [
+     2011,
+     9,
+     8
+    ],
+    [
+     2012,
+     9,
+     6
+    ],
+    [
+     2013,
+     9,
+     8
+    ],
+    [
+     2014,
+     9,
+     11
+    ],
+    [
+     2015,
+     9,
+     8
+    ],
+    [
+     2016,
+     9,
+     8
+    ],
+    [
+     2017,
+     9,
+     19
+    ],
+    [
+     2018,
+     9,
+     3
+    ],
+    [
+     2021,
+     9,
+     18
+    ],
+    [
+     2022,
+     9,
+     3
+    ],
+    [
+     2023,
+     9,
+     1
+    ],
+    [
+     2024,
+     8,
+     11
+    ],
+    [
+     2025,
+     8,
+     19
+    ]
+   ],
+   "notes": {
+    "2004": "2005: relegated",
+    "2023": "2024: champions",
+    "2025": "2026: relegated"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C.",
+    "https://en.wikipedia.org/wiki/2023%E2%80%9324_Northern_Football_League",
+    "https://wikiwand.com/en/articles/2024%E2%80%9325_Northern_Premier_League",
+    "https://leicsfootball.co.uk/northern-premier-league-2025-26/"
+   ]
+  },
+  {
+   "name": "Leyton Orient",
+   "col": [
+    255,
+    70,
+    70
+   ],
+   "rows": [
+    [
+     2004,
+     4,
+     11
+    ],
+    [
+     2005,
+     4,
+     3
+    ],
+    [
+     2006,
+     3,
+     20
+    ],
+    [
+     2007,
+     3,
+     14
+    ],
+    [
+     2008,
+     3,
+     14
+    ],
+    [
+     2009,
+     3,
+     17
+    ],
+    [
+     2010,
+     3,
+     7
+    ],
+    [
+     2011,
+     3,
+     20
+    ],
+    [
+     2012,
+     3,
+     7
+    ],
+    [
+     2013,
+     3,
+     3
+    ],
+    [
+     2014,
+     3,
+     23
+    ],
+    [
+     2015,
+     4,
+     8
+    ],
+    [
+     2016,
+     4,
+     24
+    ],
+    [
+     2017,
+     5,
+     13
+    ],
+    [
+     2018,
+     5,
+     1
+    ],
+    [
+     2019,
+     4,
+     17
+    ],
+    [
+     2020,
+     4,
+     11
+    ],
+    [
+     2021,
+     4,
+     13
+    ],
+    [
+     2022,
+     4,
+     1
+    ],
+    [
+     2023,
+     3,
+     11
+    ],
+    [
+     2024,
+     3,
+     6
+    ],
+    [
+     2025,
+     3,
+     20
+    ]
+   ],
+   "notes": {
+    "2016": "2017: out of the League",
+    "2018": "2019: champions",
+    "2025": "2026: 20th"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Leyton_Orient_F.C._seasons",
+    "https://www.sportsmole.co.uk/football/league-one/2025-26/table.html"
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "next_pt": 38,
+ "next_pt": 39,
  "account_id": "_000t_FdlLvgdT55MAvAXikhOLs57KORowgo",
  "account_name": "KeepItSortedGB",
  "ai_label": true,
@@ -100,25 +100,16 @@
   "Ramsgate",
   "Hinckley AFC",
   "Leamington",
-  "Hednesford Town"
+  "Hednesford Town",
+  "Rugby Borough",
+  "Bishop Auckland",
+  "Leyton Orient"
  ],
  "open_requests": [
   "Newark (Newark Town: all positions found 31 Dec via FCHD/Wikipedia, but tier of CML Premier 2004-08 unconfirmed; 2008-on is fine)",
   "Redditch United (no verifiable seasons found 23 Dec)"
  ],
  "recent_looks": [
-  {
-   "bg": [
-    20,
-    12,
-    6
-   ],
-   "pill": [
-    255,
-    190,
-    130
-   ]
-  },
   {
    "bg": [
     8,
@@ -140,6 +131,18 @@
    "pill": [
     150,
     210,
+    255
+   ]
+  },
+  {
+   "bg": [
+    16,
+    8,
+    22
+   ],
+   "pill": [
+    220,
+    180,
     255
    ]
   }
@@ -234,6 +237,24 @@
     "7725446529679262486"
    ],
    "notes": "All three requested on the Pt 36 video. Hinckley AFC starts 2014-15 (founded 2014). 2019-20/2020-21 left out (void/curtailed; Leamington 2020-21 tier 6 also null and void, 2019-20 tier 6 also left out, as Guiseley in Pt 34). Tier labels Step 3 Premier/Step 4 Div One/Step 5/Step 6 leagues. Leamington 2025-26 24th/24 (Sports Mole, 46 games). Hednesford 2025-26 2nd/21 + play-off winners (leicsfootball, 40 games); Hinckley 2025-26 11th/20 (leicsfootball, 38 games). Hednesford 2024-25 from Wikipedia club text only. New asks: Stockport x1 (done club, under 3+ rule)."
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "morning",
+   "pt": 38,
+   "clubs": [
+    "Rugby Borough",
+    "Bishop Auckland",
+    "Leyton Orient"
+   ],
+   "result": "POSTED via Windsor 1 Jan ~08:05 (no post id returned)",
+   "caption": "Non-league in 2019… League One now 😳🔊 wait for Leyton Orient ❤️ Send this to a Leyton Orient fan 👇 Which club next? Follow for Pt 39 👀 @the.gamer436 @ozksjzo @stoney_7586 #rugbyborough #bishopauckland #leytonorient #efl #football",
+   "replied_comment_ids": [
+    "7725581672531804950",
+    "7725620728558093079",
+    "7725610181141365537"
+   ],
+   "notes": "All three requested on the Pt 37 video. Rugby Borough starts 2018-19 (Leics Senior Premier, level 11 per Wikipedia); 2017-18 Leics Senior Div One left out (tier not confirmed); 2019-20/2020-21 left out (void). Rugby 2023-24 16th/20 (leicsfootball UCL table), 2025-26 16th/22 NPL Midlands (leicsfootball, 42 games). Bishop Auckland 2019-20/2020-21 left out (void); 2023-24 NL Div One champions (Wikipedia season page); 2024-25 11th/22 (wikiwand NPL page, 42 games); 2025-26 19th/22 relegated (leicsfootball, 42 games). Orient 2025-26 20th (Sports Mole, 46 games). Dropped Orient '2023: champions' note (overlap). Tier labels Step 3 Premier..Step 7 leagues. New asks: Stoke x1, Whitby x2, Stockport x1 (all done clubs, under 3+ rule)."
   }
  ]
 }
