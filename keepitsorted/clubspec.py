@@ -32,4 +32,4 @@ for c in S['clubs']:
     GAMES.append(dict(name=c['name'].upper(),col=tuple(c['col']),sub="position in the English league ladder",
                       notes={Y(int(k)):v for k,v in c.get('notes',{}).items()},**build(rows)))
     for k in c.get('notes',{}): assert int(k) in ys, f"note year {k} not in {c['name']} seasons"
-assert len(GAMES)==3
+assert len(GAMES) in (2,3)

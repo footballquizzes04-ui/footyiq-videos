@@ -6,7 +6,7 @@ FA=lambda n: ImageFont.truetype('anton.woff',n)
 FD=lambda n: ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',n)
 CX0,CX1,CY0,CY1=150,980,620,1250
 # timeline: each chart DUR seconds, gap TG
-starts=[0.0,9.4,18.8]; DUR=[9.1,9.1,9.6]; END=28.4; TOTAL=30.6; TEASE=0.0
+N=len(GAMES); starts=[0.0,9.4,18.8][:N]; DUR=[9.1]*(N-1)+[9.6]; END=starts[-1]+DUR[-1]; TOTAL=END+2.2; TEASE=0.0
 def seg_times(vals,dur,hold=0.9):
     w=[0.10+abs(vals[i+1]-vals[i])/max(vals)*3.0 for i in range(len(vals)-1)]
     s=sum(w); tt=[0.0]
@@ -32,9 +32,9 @@ def short(v):
     if v==0: return "$0"
     return f"${v:.2f}"
 def state(t):
-    if t<TEASE: return 2,GAMES[2]
+    if t<TEASE: return N-1,GAMES[-1]
     for gi,g in enumerate(GAMES):
-        if g['s0']-0.6<=t<g['s0']+g['dur']+ (0.6 if gi<2 else 99): return gi,g
+        if g['s0']-0.6<=t<g['s0']+g['dur']+ (0.6 if gi<N-1 else 99): return gi,g
     return 0,GAMES[0]
 rng=np.random.default_rng(3); PLACED={}
 bg=np.zeros((H,W,3),np.float32)+np.array(S['bg'],np.float32)
@@ -98,7 +98,7 @@ for t in frames:
     else:
         d.text((W/2,370),g['name'],font=FA(110),fill=ca(col),anchor='mm')
         d.text((W/2,460),g['sub'],font=FD(34),fill=ca((150,155,175)),anchor='mm')
-    if t>=2.6: d.text((W/2,515),("FINAL ONE" if gi==2 else f"{gi+1} / 3"),font=FD(30),fill=ca((110,115,135)),anchor='mm')
+    if t>=2.6: d.text((W/2,515),("FINAL ONE" if gi==N-1 else f"{gi+1} / {N}"),font=FD(30),fill=ca((110,115,135)),anchor='mm')
     acc=0
     for tn,ts in TIERS[:g['ntiers']]:
         yc=Y(ym-acc-ts/2+0.5); acc+=ts
@@ -151,8 +151,8 @@ for t in frames:
         if t-END>0.2:
             d.text((W/2,1720),"Which club should be next?",font=FA(72),fill=(255,190,60),anchor='mm',stroke_width=4,stroke_fill=(0,0,0))
             d.text((W/2,1800),"Follow - your club could be next",font=FD(36),fill=(255,255,255),anchor='mm')
-    elif gi==2 and t>g['s0']+2.0:
-        d.text((W/2,1740),S['share'],font=FA(70),fill=GAMES[2]['col'],anchor='mm',stroke_width=4,stroke_fill=(0,0,0))
+    elif gi==N-1 and t>g['s0']+2.0:
+        d.text((W/2,1740),S['share'],font=FA(70),fill=GAMES[-1]['col'],anchor='mm',stroke_width=4,stroke_fill=(0,0,0))
     d.text((W/2,1860),"Data: final league positions, Wikipedia & FCHD",font=FD(24),fill=(90,95,115),anchor='mm')
     if t==0: FIRST=np.asarray(im).copy()
     if t>TOTAL-0.5:

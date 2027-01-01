@@ -4,6 +4,14 @@ Each scheduled run makes ONE video and posts it to the KeepItSortedGB TikTok acc
 Rhys (the owner) chose fully automatic posting on 30 Dec 2026. Quality matters more than posting on time:
 **if any check below fails, do NOT post.** Send Rhys the video with the reason instead (see "Stop rules").
 
+## Experiments (read first)
+Rhys gave Claude free rein to test formats and grow the account (1 Jan 2027). Before making anything:
+- read `experiments.md` and apply its **Active test** to the slots it names
+- add `"test": "<id>"` to the state.json log entry (or `"test": "control"`)
+
+A test can change format details like length, hook style, tags or header. It can never relax the data rules or the stop rules.
+Club videos can have 2 or 3 clubs (`clubs` list in the spec). Two clubs make a video of about 21s; three make one of about 30.6s.
+
 ## Daily slots (set by Rhys, 1 Jan 2027)
 - **8am and 8pm: "Club Histories"** (the format below). Requested clubs first. Fill any gaps from the BACKUP LIST.
 - **12:30: "Football in data".** A topical or football-facts video made of 3 value charts (year → number), built with `make_values.sh` and a values spec. See the "Midday video" section and `topics.md`. If no topic can be fully verified, make a Club Histories video instead. If that isn't possible either, skip the slot.

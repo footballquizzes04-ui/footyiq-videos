@@ -1,6 +1,7 @@
 import numpy as np, json, wave, math
-SR=44100; TOTAL=30.6; END=28.4; TEASE=0.0
+SR=44100; TEASE=0.0
 TL=json.load(open('timeline.json'))
+END=max(g['s0']+g['dur'] for g in TL); TOTAL=END+2.2
 a=np.zeros(int(TOTAL*SR),np.float32); rng=np.random.default_rng(2)
 def add(x,at,g=1.0):
     o=int(at*SR); n=min(len(x),len(a)-o)
