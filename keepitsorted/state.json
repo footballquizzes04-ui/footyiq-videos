@@ -1,5 +1,5 @@
 {
- "next_pt": 39,
+ "next_pt": 40,
  "account_id": "_000t_FdlLvgdT55MAvAXikhOLs57KORowgo",
  "account_name": "KeepItSortedGB",
  "ai_label": true,
@@ -103,25 +103,16 @@
   "Hednesford Town",
   "Rugby Borough",
   "Bishop Auckland",
-  "Leyton Orient"
+  "Leyton Orient",
+  "Prestwich Heys",
+  "Blyth Spartans",
+  "Fleetwood Town"
  ],
  "open_requests": [
   "Newark (Newark Town: all positions found 31 Dec via FCHD/Wikipedia, but tier of CML Premier 2004-08 unconfirmed; 2008-on is fine)",
   "Redditch United (no verifiable seasons found 23 Dec)"
  ],
  "recent_looks": [
-  {
-   "bg": [
-    8,
-    18,
-    10
-   ],
-   "pill": [
-    170,
-    240,
-    180
-   ]
-  },
   {
    "bg": [
     6,
@@ -144,6 +135,18 @@
     220,
     180,
     255
+   ]
+  },
+  {
+   "bg": [
+    20,
+    10,
+    6
+   ],
+   "pill": [
+    255,
+    200,
+    150
    ]
   }
  ],
@@ -264,6 +267,25 @@
    "result": "SKIPPED (not posted): fewer than 3 usable clubs",
    "replied_comment_ids": [],
    "notes": "Windsor comment data was cached ~4.5h old (pre-dates the Pt 38 post, so no Pt 38 comments visible); force_refresh refused: plan has no on-demand refresh. Only usable request: Newark (open_requests). Redditch still unverifiable. Other asks all done clubs under the 3+ rule: Whitby x2 (same user, lockie_zimmy), Stoke x1, Stockport x1. next_pt stays 39."
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "evening",
+   "pt": 39,
+   "test": "control",
+   "clubs": [
+    "Prestwich Heys",
+    "Blyth Spartans",
+    "Fleetwood Town"
+   ],
+   "result": "POSTED via Windsor 1 Jan ~19:55 (no post id returned)",
+   "caption": "Tier 9 in 2005… League One by 2014 😳🔊 wait for Fleetwood Town ❤️ Send this to a Fleetwood fan 👇 Which club next? Follow for Pt 40 👀 @harrison.daviesha @ne24_callumk @peakoliver30 #prestwichheys #blythspartans #fleetwoodtown #efl #football",
+   "replied_comment_ids": [
+    "7725882897195893526",
+    "7725877123215803175",
+    "7725835599181103905"
+   ],
+   "notes": "All three requested on the Pt 38 video (Windsor data fresh this run). Prestwich Heys starts 2016-17 (joined NWCFL Div One, level 10 per 2017-18 NWCFL Wikipedia page; 2016-17 Div One sits below Premier below NPL Div One North); Manchester League 2004-16 left out (level 11 stated only for today). Prestwich positions from FCHD (2025-26 7th/24, 46 games); 2019-20/2020-21 left out (abandoned). Blyth 2019-20 (PPG-curtailed, tier 6) and 2020-21 (void) left out, as Guiseley Pt 34. Blyth 2025-26 16th/22 NPL East Division, tier 8 (leicsfootball, 42 games). Fleetwood 2025-26 15th (Sports Mole, 46 games). Tier labels Step 3 Premier..Step 6 leagues. Only other new ask: 'Bishop' (not a request). Open asks for done clubs: Whitby x2, Stoke x1, Stockport x1 (under 3+ rule)."
   }
  ]
 }
