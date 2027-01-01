@@ -1,8 +1,19 @@
-# KeepItSortedGB: automatic "Club Histories" post
+# KeepItSortedGB: automatic posts
 
 Each scheduled run makes ONE video and posts it to the KeepItSortedGB TikTok account on its own.
 Rhys (the owner) chose fully automatic posting on 30 Dec 2026. Quality matters more than posting on time:
 **if any check below fails, do NOT post.** Send Rhys the video with the reason instead (see "Stop rules").
+
+## Daily slots (set by Rhys, 1 Jan 2027)
+- **8am and 8pm: "Club Histories"** (the format below). Requested clubs first. Fill any gaps from the BACKUP LIST.
+- **12:30: "Football in data".** A topical or football-facts video made of 3 value charts (year → number), built with `make_values.sh` and a values spec. See the "Midday video" section and `topics.md`. If no topic can be fully verified, make a Club Histories video instead. If that isn't possible either, skip the slot.
+
+## Picking clubs (what the numbers say, 1 Jan 2027)
+- Recognisable EFL/ex-league clubs with a big story did best: Chesterfield 7.2K, Swindon 5.5K, Arsenal 3K, Wimbledon 2.7K.
+- The deep non-league trios on 30–31 Dec got 450–900 views.
+- So: at most ONE club below tier 6 per video, unless all three were requested in the last 7 days, and the finale should be a club most UK fans know.
+- BACKUP LIST (well-known clubs not done yet; check `done_clubs` first): QPR, Reading, Norwich, Sheffield Wednesday, Sheffield United, Fulham, Everton, Crystal Palace, Wycombe, Peterborough, Huddersfield, Barnsley, Doncaster, Grimsby, Hartlepool, Carlisle, Exeter, Colchester, Walsall, Shrewsbury, Cheltenham, Forest Green, Harrogate, Fleetwood, Morecambe, Chester.
+- Good trios share a story: "all three were in the Prem", "three clubs that fell out of the League", a region, or a rivalry.
 
 ## The format (do not change it)
 - Three clubs per video. Each club's final league position every season, drawn as a glowing line on the English league ladder, with synthesised sound.
@@ -96,6 +107,24 @@ Send a short message (PushNotification if available, and the final reply) with:
 - the caption
 - anything he should do by hand, like pinning a comment
 - the video file
+
+## Midday video ("Football in data", 12:30 slot)
+1. Pick the topic as `topics.md` says.
+2. Collect every value from the sources into `specs/valuesN.json`, and record the URLs in each chart's `sources`. Copy the layout of `specs/example_values_boxingday.json`:
+   - `header` (e.g. "Football, as sound"), `hook1`, `hook2`, `share`, `question`, `data_credit`, `bg`, `pill`
+   - 3 `charts`, each with `name`, `col`, `sub`, `unit`, `under`, `grid` (4–6 round numbers covering the range), `data` as `[[year, value], ...]`, `notes` keyed by year (2–3 labels), and `flash`: "min", "max" or "last" (the point that flashes and crashes in the sound)
+   - `decimals` for non-whole numbers
+3. Cross-check every value against a second page where one exists, and check that totals add up with code.
+4. Draw the stills, check them, then render:
+   ```
+   bash make_values.sh specs/valuesN.json x.mp4 stills 1 6 12 17 24 27
+   bash make_values.sh specs/valuesN.json "out/<Topic> - As Sound.mp4"
+   ```
+   It must print `video`, `audio` and a duration of about 29.2.
+5. Upload and post the same way (steps 5 and 8 below):
+   - Caption: `<hook>… 😳🔊 wait for the last one <emoji> <share line> 👇 <question> #football #<topic tags> #premierleague`
+   - No Pt number (Pt numbers are for Club Histories only), and don't change `next_pt`.
+6. Tick the topic in `topics.md`, log it in `state.json` with `"slot":"midday"` and `"pt":null`, and push.
 
 ## Stop rules: don't post, send Rhys the video and the reason instead
 - Any season you couldn't verify, any check in step 4 failing, or the render failing.
