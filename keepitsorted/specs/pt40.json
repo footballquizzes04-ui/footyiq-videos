@@ -1,0 +1,290 @@
+{
+ "pt": 40,
+ "region": "south",
+ "low_tiers": [
+  [
+   "Step 3 Premier",
+   22
+  ],
+  [
+   "Step 4 Div One",
+   22
+  ],
+  [
+   "Step 5 leagues",
+   22
+  ]
+ ],
+ "hook1": "CHAMPIONSHIP IN 2007",
+ "hook2": "LEAGUE TWO NOW...",
+ "share": "Send this to a Colchester fan",
+ "bg": [
+  8,
+  18,
+  12
+ ],
+ "pill": [
+  170,
+  255,
+  200
+ ],
+ "clubs": [
+  {
+   "name": "Waltham Abbey",
+   "col": [
+    120,
+    230,
+    140
+   ],
+   "rows": [
+    [
+     2005,
+     9,
+     2
+    ],
+    [
+     2006,
+     8,
+     10
+    ],
+    [
+     2007,
+     8,
+     14
+    ],
+    [
+     2008,
+     8,
+     4
+    ],
+    [
+     2009,
+     7,
+     21
+    ],
+    [
+     2010,
+     8,
+     11
+    ],
+    [
+     2011,
+     8,
+     14
+    ],
+    [
+     2012,
+     8,
+     12
+    ],
+    [
+     2013,
+     8,
+     18
+    ],
+    [
+     2014,
+     8,
+     17
+    ],
+    [
+     2015,
+     8,
+     21
+    ],
+    [
+     2016,
+     8,
+     20
+    ],
+    [
+     2017,
+     8,
+     19
+    ],
+    [
+     2018,
+     8,
+     9
+    ],
+    [
+     2021,
+     8,
+     11
+    ],
+    [
+     2022,
+     8,
+     11
+    ],
+    [
+     2023,
+     8,
+     4
+    ],
+    [
+     2024,
+     8,
+     4
+    ],
+    [
+     2025,
+     8,
+     3
+    ]
+   ],
+   "notes": {
+    "2008": "2009: play-off winners",
+    "2009": "2010: straight back down",
+    "2025": "2026: 3rd"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Waltham_Abbey_F.C.",
+    "https://wikiwand.com/cs/Waltham_Abbey_FC",
+    "https://en.wikipedia.org/wiki/2005%E2%80%9306_Essex_Senior_Football_League",
+    "https://fchd.info/lghist/essex2006.htm",
+    "https://fchd.info/lghist/isth2007.htm",
+    "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/2007-08_Isthmian_League.html",
+    "https://en.wikipedia.org/wiki/2008%E2%80%9309_Isthmian_League",
+    "https://fchd.info/lghist/isth2010.htm",
+    "https://fchd.info/lghist/isth2019.htm",
+    "https://en.wikipedia.org/wiki/2021%E2%80%9322_Southern_Football_League",
+    "https://en.wikipedia.org/wiki/2022%E2%80%9323_Southern_Football_League",
+    "https://en.wikipedia.org/wiki/2023%E2%80%9324_Southern_Football_League",
+    "https://wiki.krisyotam.com/content/wikipedia_en_all_nopic_2026-03/2024-25_Isthmian_League",
+    "https://www.isthmian.co.uk/articles/wroxham-and-newmarket-survive-despite-draws-and-the-seasiders-take-second",
+    "https://isthmian.co.uk/articles/its-play-off-tuesday"
+   ]
+  },
+  {
+   "name": "Colchester United",
+   "col": [
+    80,
+    150,
+    255
+   ],
+   "rows": [
+    [
+     2004,
+     3,
+     15
+    ],
+    [
+     2005,
+     3,
+     2
+    ],
+    [
+     2006,
+     2,
+     10
+    ],
+    [
+     2007,
+     2,
+     24
+    ],
+    [
+     2008,
+     3,
+     12
+    ],
+    [
+     2009,
+     3,
+     8
+    ],
+    [
+     2010,
+     3,
+     10
+    ],
+    [
+     2011,
+     3,
+     10
+    ],
+    [
+     2012,
+     3,
+     20
+    ],
+    [
+     2013,
+     3,
+     16
+    ],
+    [
+     2014,
+     3,
+     19
+    ],
+    [
+     2015,
+     3,
+     23
+    ],
+    [
+     2016,
+     4,
+     8
+    ],
+    [
+     2017,
+     4,
+     13
+    ],
+    [
+     2018,
+     4,
+     8
+    ],
+    [
+     2019,
+     4,
+     6
+    ],
+    [
+     2020,
+     4,
+     20
+    ],
+    [
+     2021,
+     4,
+     15
+    ],
+    [
+     2022,
+     4,
+     20
+    ],
+    [
+     2023,
+     4,
+     22
+    ],
+    [
+     2024,
+     4,
+     10
+    ],
+    [
+     2025,
+     4,
+     12
+    ]
+   ],
+   "notes": {
+    "2006": "2007: 10th in the Champ",
+    "2007": "2008: relegated",
+    "2015": "2016: down to League Two",
+    "2025": "2026: 12th"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_Colchester_United_F.C._seasons",
+    "https://www.sportsmole.co.uk/football/league-two/2025-26/table.html"
+   ]
+  }
+ ]
+}

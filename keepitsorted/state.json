@@ -1,5 +1,5 @@
 {
- "next_pt": 40,
+ "next_pt": 41,
  "account_id": "_000t_FdlLvgdT55MAvAXikhOLs57KORowgo",
  "account_name": "KeepItSortedGB",
  "ai_label": true,
@@ -106,25 +106,15 @@
   "Leyton Orient",
   "Prestwich Heys",
   "Blyth Spartans",
-  "Fleetwood Town"
+  "Fleetwood Town",
+  "Waltham Abbey",
+  "Colchester"
  ],
  "open_requests": [
   "Newark (Newark Town: all positions found 31 Dec via FCHD/Wikipedia, but tier of CML Premier 2004-08 unconfirmed; 2008-on is fine)",
   "Redditch United (no verifiable seasons found 23 Dec)"
  ],
  "recent_looks": [
-  {
-   "bg": [
-    6,
-    12,
-    24
-   ],
-   "pill": [
-    150,
-    210,
-    255
-   ]
-  },
   {
    "bg": [
     16,
@@ -147,6 +137,18 @@
     255,
     200,
     150
+   ]
+  },
+  {
+   "bg": [
+    8,
+    18,
+    12
+   ],
+   "pill": [
+    170,
+    255,
+    200
    ]
   }
  ],
@@ -286,6 +288,22 @@
     "7725835599181103905"
    ],
    "notes": "All three requested on the Pt 38 video (Windsor data fresh this run). Prestwich Heys starts 2016-17 (joined NWCFL Div One, level 10 per 2017-18 NWCFL Wikipedia page; 2016-17 Div One sits below Premier below NPL Div One North); Manchester League 2004-16 left out (level 11 stated only for today). Prestwich positions from FCHD (2025-26 7th/24, 46 games); 2019-20/2020-21 left out (abandoned). Blyth 2019-20 (PPG-curtailed, tier 6) and 2020-21 (void) left out, as Guiseley Pt 34. Blyth 2025-26 16th/22 NPL East Division, tier 8 (leicsfootball, 42 games). Fleetwood 2025-26 15th (Sports Mole, 46 games). Tier labels Step 3 Premier..Step 6 leagues. Only other new ask: 'Bishop' (not a request). Open asks for done clubs: Whitby x2, Stoke x1, Stockport x1 (under 3+ rule)."
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "morning",
+   "pt": 40,
+   "test": "T1",
+   "clubs": [
+    "Waltham Abbey",
+    "Colchester United"
+   ],
+   "result": "POSTED via Windsor 2 Jan ~08:30 (no post id returned)",
+   "caption": "Championship in 2007… League Two now 😳🔊 wait for Colchester 💙 Send this to a Colchester fan 👇 Which club next? Follow for Pt 41 👀 @stoney_7586 #walthamabbey #colchester #colchesterunited #efl #football",
+   "replied_comment_ids": [
+    "7725939071994659623"
+   ],
+   "notes": "T1 two-club video (21.2s). Waltham Abbey requested by stoney_7586 on the Pt 39 video; Colchester from BACKUP LIST (Essex pairing, known finale). Waltham Abbey starts 2005-06 (Essex Senior League 2nd, tier 9; Wikipedia + FCHD agree); 2004-05 left out (FCHD says 3rd, Wikipedia club text says 2nd: conflict). 2019-20/2020-21 left out (void). 2006-07 10th (FCHD), 2007-08 14th (Wikipedia mirror), 2008-09 4th + play-off winners, 2009-10 21st Isthmian Premier (tier 7), 2010-18 from cs Wikipedia table, 2018-19 9th Isthmian South Central (FCHD), 2021-24 Southern D1 Central 11th/11th/4th, 2024-25 4th Isthmian North (Wikipedia dump + Isthmian site), 2025-26 3rd Isthmian North (Wikipedia infobox + Isthmian site; lost play-off semi). Colchester 2004-25 Wikipedia list, 2025-26 12th (Sports Mole, 46 games). Tier labels Step 3 Premier/Step 4 Div One/Step 5 leagues. Other asks: done clubs only (Whitby x2 same user, Stoke x1, Stockport x1)."
   }
  ]
 }
