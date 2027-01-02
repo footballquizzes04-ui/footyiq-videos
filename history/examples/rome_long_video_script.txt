@@ -1,0 +1,92 @@
+#open
+{hill}In the middle of Rome, there's a hill that shouldn't be there. {size}It's called Monte Testatcho. It's about thirty-five metres high, and nearly a kilometre around. {grass}From a distance, it looks like any other grassy hill.
++0.7
+{dig}But start digging, and there's no soil. {shards}It's broken pottery. All of it. {jars}Tens of millions of smashed jars, {oil}and every one of them once carried olive oil, shipped to Rome from across the sea.
++0.9
+{onething}This hill is the rubbish from just one of the things Rome ate. {million}So how do you feed a city of maybe a million people, {notruck}with no trucks, no trains, and no fridges?
++0.8
+{promise}The answer is a free food handout, some of the biggest ships in the ancient world, an emperor pelted with bread, {secret}and a secret. Whoever controlled Rome's food could control Rome.
++2.2
+#s2
+{big}Two thousand years ago, Rome was probably the biggest city on Earth. {guess}Nobody took a proper count, {debate}so historians still argue about the number. Some say half a million. Many say a million, or more.
++0.6
+{grain}Either way, they mostly ate grain. {bread}Bread, porridge, and more bread. {tonnes}Modern estimates say the city got through somewhere between a hundred and fifty thousand and two hundred and seventy thousand tonnes of it a year.
++0.6
+{fields}The farms around Rome couldn't grow anywhere near that much. {italy}And moving grain by road, on ox carts, was slow and expensive. {sea}So most of it had to come by sea.
++0.7
+{why}But before we follow the ships, there's a question. {care}Why did the people in charge care so much about feeding everyone?
++1.2
+#s3
+{gracchus}In one hundred and twenty-three B C, a politician called Gaius Gracchus passed a law. {cheap}Every adult male citizen could buy a fixed amount of grain each month, at a price below the market.
++0.6
+{clodius}Sixty-five years later, another politician, Clodius, went one better. {free}He made it free. {queue}Around three hundred and twenty thousand men signed up.
++0.6
+{ration}Each got about thirty-three kilos a month. {two}That's enough bread for two people, but not for a whole family. {caesar}Julius Caesar cut the list to a hundred and fifty thousand. {augustus}Augustus let it grow again, to about two hundred thousand.
++0.6
+{lesson}And every politician learned the same lesson. {votes}Free grain won you friends. {riots}Empty shops started riots. {juvenal}A poet called Juvenal later sneered that all the Roman people wanted was two things: {panem}bread, and circuses.
++0.7
+{where}So where did all that bread come from?
++1.2
+#s4
+{map}Look at a map of the Roman world, and you can see the answer. {wheat}Rome's grain came from the places where wheat grew best: {sicily}Sicily, {africa}North Africa, around modern Tunisia, {egypt}and above all, Egypt.
++0.6
+{nile}Every summer, the Nile flooded, and left behind rich black mud that grew wheat year after year. {josephus}The historian Josephus wrote that Egypt alone fed Rome for four months of every year.
++0.6
+{barges}The grain was carried down the river to Alexandria, {fleet}and loaded onto a fleet of huge ships that sailed for Italy every spring.
++0.6
+{isis}Around the year one hundred and fifty, a writer called Lucian saw one of these ships, the Isis, blown off course into the port of Athens. {long}He says she was about fifty-five metres long. {crowd}People crowded the docks just to stare at her. {army}Her crew was like a small army, {heron}and the whole thing was steered by one little old man, called Heron, with a tiller Lucian compares to a broomstick.
++0.6
+{attica}The locals said she carried enough grain to feed everyone in Attica for a whole year.
++0.7
+{winter}But there was a catch. {storms}In winter, the Mediterranean is stormy, and Roman sailors mostly stayed in port. {gap}So for months at a time, almost nothing came in. {what}And if the summer harvest failed, the city found out the hard way.
++1.2
+#s5
+{claud}In the year fifty-one, it happened to the emperor Claudius. {harvest}After several bad harvests in a row, food in Rome was running out.
++0.6
+{forum}Claudius was in the Forum, hearing court cases, when a crowd surrounded him. {pelt}They shouted at him, and they threw pieces of bread at him. {back}He had to escape into the palace through a back door.
++0.7
+{fifteen}When they checked the stores, the historian Tacitus says Rome had food for fifteen days. No more.
++0.7
+{tac}Tacitus put it bluntly. {boats}The lives of the Roman people depended on cargo boats, {chance}and on chance.
++0.7
+{fix}So Claudius tried to take the chance out of it. {insure}He promised merchants that if they sailed in winter and lost their ship to a storm, he would cover the loss. {builders}He gave special rewards to anyone who built ships for the grain trade.
++0.6
+{harbour}And he started a brand new harbour, near the mouth of the river Tiber. {naples}Until then, big cargo ships often unloaded far to the south, near Naples. {obelisk}To build it, Claudius took a giant ship that had carried an obelisk from Egypt, and sank it, to form part of the harbour.
++1.2
+#s6
+{twist}But here's the part that surprised me. {kind}Feeding Rome wasn't just kindness. {weapon}The food supply was a weapon.
++0.8
+{aug2}Augustus understood that. {eg2}After he took Egypt, he didn't treat it like an ordinary province. {ban}No senator was allowed to set foot in it without his permission. {why2}Tacitus explains why. Whoever held Egypt, even with a small force, could starve Italy.
++0.7
+{germ}In the year nineteen, that rule caught out one of the most popular men in the empire: Germanicus, the emperor's adopted son. {tour}He went sightseeing in Egypt, {granary}and while he was there, he opened the state granaries, to bring the price of food down.
++0.6
+{tib}His adoptive father, the emperor Tiberius, gave him a sharp telling-off. {perm}Germanicus had gone into Alexandria without asking. {popular}A popular prince, with his hand on Rome's grain, was exactly what the rule was there to stop.
++0.8
+{sixnine}Fifty years later, in the year sixty-nine, Rome had four emperors in a single year. {vesp}One of them, a general called Vespasian, made a move that tells you everything. {egypt3}He went to Egypt, Rome's main source of food. {hold}Holding the grain meant his rival's armies could be starved of supplies. {won}By the end of the year, Vespasian was emperor.
++0.7
+{dole}So the free grain wasn't charity. {kept}It was how you kept Rome quiet. {line}And the long sea road that brought it was how you could lose Rome.
++1.2
+#s7
+{notall}But grain wasn't the only thing Rome needed. {oilx}Romans used olive oil for cooking, for lamps, and even for washing. {spain}And a huge amount of it came from southern Spain, in big round jars called amphorae.
++0.6
+{label}Each jar was painted with labels, a bit like a receipt. {weights}The weight of the empty jar, the weight of the oil, who shipped it, and who checked it. {cheat}Anyone could weigh it again, so nobody could cheat.
++0.6
+{empty}But once the jar was empty, there was a problem. {reuse}These jars were thick, and they broke into big curved pieces, still soaked in oil. {useless}They were probably no good for building. {smash}So the Romans smashed them, and stacked the pieces in neat terraces, {lime}and sprinkled lime on top to hide the smell of rotten oil.
++0.6
+{peak}At its busiest, in the late second century, up to a hundred and thirty thousand jars a year were dumped here. {count}One estimate puts the total at fifty-three million. {disputed}The archaeologist who runs the dig thinks it's nearer twenty-five million. {either}Either way, they made a hill.
++0.7
+{aurel}And the handout kept growing. {ovens}In the two hundred and seventies, the emperor Orreelian is credited with switching from grain to baked bread, {pork}and added pork, oil and salt. {peak2}This was the Roman food machine at its peak.
++1.2
+#s8
+{end}So what happened when the machine stopped?
++0.6
+{const}In three hundred and thirty, the emperor Constantine founded a new capital in the east, Constantinople. {divert}And Egypt's grain fleet started sailing there instead.
++0.6
+{afr2}Rome was left depending on North Africa. {vandal}Then, in four hundred and thirty-nine, the Vandals captured Carthage, {lost}and Rome lost the grain that had fed it for centuries.
++0.7
+{shrink}The city shrank. {guess2}Nobody counted this either, but by the year five hundred, one estimate puts Rome at about a hundred thousand people. {less}Some think it was far fewer.
++0.8
+{still}But the hill is still there. {grass2}Grass on top, and tens of millions of broken jars underneath. {remains}The last thing left of the meals that fed a million people.
++1.0
+{next}Next Sunday: what a T. rex could actually do to you.
++4
