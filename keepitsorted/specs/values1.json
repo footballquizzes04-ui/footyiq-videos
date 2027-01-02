@@ -1,0 +1,490 @@
+{
+ "header": "Football, as sound",
+ "hook1": "DERBY GOT 11 POINTS",
+ "hook2": "IN A WHOLE SEASON...",
+ "share": "Send this to a Derby fan",
+ "question": "Which bottom side was the worst ever?",
+ "data_credit": "Premier League final tables, 1995-96 to 2025-26",
+ "bg": [
+  18,
+  8,
+  10
+ ],
+ "pill": [
+  255,
+  190,
+  190
+ ],
+ "charts": [
+  {
+   "name": "BOTTOM CLUB",
+   "col": [
+    255,
+    90,
+    90
+   ],
+   "sub": "Points of the club that finished 20th",
+   "unit": "points",
+   "under": "for last place",
+   "grid": [
+    0,
+    10,
+    20,
+    30,
+    40
+   ],
+   "data": [
+    [
+     1996,
+     29
+    ],
+    [
+     1997,
+     34
+    ],
+    [
+     1998,
+     33
+    ],
+    [
+     1999,
+     30
+    ],
+    [
+     2000,
+     24
+    ],
+    [
+     2001,
+     26
+    ],
+    [
+     2002,
+     28
+    ],
+    [
+     2003,
+     19
+    ],
+    [
+     2004,
+     33
+    ],
+    [
+     2005,
+     32
+    ],
+    [
+     2006,
+     15
+    ],
+    [
+     2007,
+     28
+    ],
+    [
+     2008,
+     11
+    ],
+    [
+     2009,
+     32
+    ],
+    [
+     2010,
+     19
+    ],
+    [
+     2011,
+     33
+    ],
+    [
+     2012,
+     25
+    ],
+    [
+     2013,
+     25
+    ],
+    [
+     2014,
+     30
+    ],
+    [
+     2015,
+     30
+    ],
+    [
+     2016,
+     17
+    ],
+    [
+     2017,
+     24
+    ],
+    [
+     2018,
+     31
+    ],
+    [
+     2019,
+     16
+    ],
+    [
+     2020,
+     21
+    ],
+    [
+     2021,
+     23
+    ],
+    [
+     2022,
+     22
+    ],
+    [
+     2023,
+     25
+    ],
+    [
+     2024,
+     16
+    ],
+    [
+     2025,
+     12
+    ],
+    [
+     2026,
+     20
+    ]
+   ],
+   "notes": {
+    "2008": "2008: Derby 11",
+    "2025": "2025: Saints 12"
+   },
+   "flash": "min",
+   "sources": [
+    "https://github.com/jalapic/engsoccerdata (results 1995-96 to 2024-25, tables computed, deductions applied)",
+    "https://github.com/openfootball/football.json (2022-23, 2025-26 results)",
+    "https://www.sportsmole.co.uk/football/Premier-League/2025-26/table.html",
+    "https://en.wikipedia.org/wiki/Premier_League_records_and_statistics",
+    "https://www.fourfourtwo.com/us/features/worst-premier-league-teams-ever-points-total",
+    "Wikipedia season pages (20th place) for 1995-96 to 2022-23",
+    "https://www.nbcsports.com/soccer/news/premier-league-relegation-history-relegated-teams-by-season-length-of-absence"
+   ]
+  },
+  {
+   "name": "17TH PLACE",
+   "col": [
+    255,
+    200,
+    80
+   ],
+   "sub": "Points of the lowest club that stayed up",
+   "unit": "points",
+   "under": "to survive",
+   "grid": [
+    30,
+    35,
+    40,
+    45
+   ],
+   "data": [
+    [
+     1996,
+     38
+    ],
+    [
+     1997,
+     41
+    ],
+    [
+     1998,
+     40
+    ],
+    [
+     1999,
+     41
+    ],
+    [
+     2000,
+     36
+    ],
+    [
+     2001,
+     42
+    ],
+    [
+     2002,
+     40
+    ],
+    [
+     2003,
+     44
+    ],
+    [
+     2004,
+     39
+    ],
+    [
+     2005,
+     34
+    ],
+    [
+     2006,
+     38
+    ],
+    [
+     2007,
+     38
+    ],
+    [
+     2008,
+     36
+    ],
+    [
+     2009,
+     35
+    ],
+    [
+     2010,
+     35
+    ],
+    [
+     2011,
+     40
+    ],
+    [
+     2012,
+     37
+    ],
+    [
+     2013,
+     39
+    ],
+    [
+     2014,
+     36
+    ],
+    [
+     2015,
+     38
+    ],
+    [
+     2016,
+     39
+    ],
+    [
+     2017,
+     40
+    ],
+    [
+     2018,
+     36
+    ],
+    [
+     2019,
+     36
+    ],
+    [
+     2020,
+     35
+    ],
+    [
+     2021,
+     39
+    ],
+    [
+     2022,
+     38
+    ],
+    [
+     2023,
+     36
+    ],
+    [
+     2024,
+     32
+    ],
+    [
+     2025,
+     38
+    ],
+    [
+     2026,
+     41
+    ]
+   ],
+   "notes": {
+    "2003": "2003: Bolton 44",
+    "2024": "2024: Forest 32"
+   },
+   "flash": "min",
+   "sources": [
+    "https://github.com/jalapic/engsoccerdata (results 1995-96 to 2024-25, tables computed, deductions applied)",
+    "https://github.com/openfootball/football.json (2022-23, 2025-26 results)",
+    "https://www.sportsmole.co.uk/football/Premier-League/2025-26/table.html",
+    "https://www.olbg.com/blogs/40-point-marker-premier-league-relegation-myth",
+    "https://www.thestatszone.com/how-many-points-to-avoid-premier-league-relegation-254752"
+   ],
+   "ymin": 30
+  },
+  {
+   "name": "CHAMPIONS",
+   "col": [
+    120,
+    220,
+    255
+   ],
+   "sub": "Points of the Premier League champions",
+   "unit": "points",
+   "under": "for the title",
+   "grid": [
+    70,
+    80,
+    90,
+    100
+   ],
+   "data": [
+    [
+     1996,
+     82
+    ],
+    [
+     1997,
+     75
+    ],
+    [
+     1998,
+     78
+    ],
+    [
+     1999,
+     79
+    ],
+    [
+     2000,
+     91
+    ],
+    [
+     2001,
+     80
+    ],
+    [
+     2002,
+     87
+    ],
+    [
+     2003,
+     83
+    ],
+    [
+     2004,
+     90
+    ],
+    [
+     2005,
+     95
+    ],
+    [
+     2006,
+     91
+    ],
+    [
+     2007,
+     89
+    ],
+    [
+     2008,
+     87
+    ],
+    [
+     2009,
+     90
+    ],
+    [
+     2010,
+     86
+    ],
+    [
+     2011,
+     80
+    ],
+    [
+     2012,
+     89
+    ],
+    [
+     2013,
+     89
+    ],
+    [
+     2014,
+     86
+    ],
+    [
+     2015,
+     87
+    ],
+    [
+     2016,
+     81
+    ],
+    [
+     2017,
+     93
+    ],
+    [
+     2018,
+     100
+    ],
+    [
+     2019,
+     98
+    ],
+    [
+     2020,
+     99
+    ],
+    [
+     2021,
+     86
+    ],
+    [
+     2022,
+     93
+    ],
+    [
+     2023,
+     89
+    ],
+    [
+     2024,
+     91
+    ],
+    [
+     2025,
+     84
+    ],
+    [
+     2026,
+     85
+    ]
+   ],
+   "notes": {
+    "1997": "1997: Man Utd 75",
+    "2018": "2018: City 100"
+   },
+   "flash": "max",
+   "sources": [
+    "https://github.com/jalapic/engsoccerdata (results 1995-96 to 2024-25, tables computed, deductions applied)",
+    "https://github.com/openfootball/football.json (2022-23, 2025-26 results)",
+    "https://www.sportsmole.co.uk/football/Premier-League/2025-26/table.html",
+    "https://aws.fbref.com/en/comps/9/history/Premier-League-Seasons",
+    "https://en.wikipedia.org/wiki/List_of_Premier_League_seasons"
+   ],
+   "ymin": 70
+  }
+ ]
+}

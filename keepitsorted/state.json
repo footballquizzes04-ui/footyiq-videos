@@ -304,6 +304,30 @@
     "7725939071994659623"
    ],
    "notes": "T1 two-club video (21.2s). Waltham Abbey requested by stoney_7586 on the Pt 39 video; Colchester from BACKUP LIST (Essex pairing, known finale). Waltham Abbey starts 2005-06 (Essex Senior League 2nd, tier 9; Wikipedia + FCHD agree); 2004-05 left out (FCHD says 3rd, Wikipedia club text says 2nd: conflict). 2019-20/2020-21 left out (void). 2006-07 10th (FCHD), 2007-08 14th (Wikipedia mirror), 2008-09 4th + play-off winners, 2009-10 21st Isthmian Premier (tier 7), 2010-18 from cs Wikipedia table, 2018-19 9th Isthmian South Central (FCHD), 2021-24 Southern D1 Central 11th/11th/4th, 2024-25 4th Isthmian North (Wikipedia dump + Isthmian site), 2025-26 3rd Isthmian North (Wikipedia infobox + Isthmian site; lost play-off semi). Colchester 2004-25 Wikipedia list, 2025-26 12th (Sports Mole, 46 games). Tier labels Step 3 Premier/Step 4 Div One/Step 5 leagues. Other asks: done clubs only (Whitby x2 same user, Stoke x1, Stockport x1)."
+  },
+  {
+   "date": "2027-01-02",
+   "slot": "midday",
+   "pt": null,
+   "test": "control",
+   "topic": "Bottom of the Premier League (bottom club / 17th / champions' points)",
+   "spec": "specs/values1.json",
+   "result": "POSTED via Windsor 2 Jan ~12:20 (no post id returned)",
+   "caption": "Derby got 11 points in a whole season… 😳🔊 wait for the last one 💯 Send this to a Derby fan 👇 Which bottom side was the worst ever? #football #derbycounty #relegation #premierleague",
+   "sources": [
+    "Wikipedia season pages (20th place) for 1995-96 to 2022-23",
+    "https://aws.fbref.com/en/comps/9/history/Premier-League-Seasons",
+    "https://en.wikipedia.org/wiki/List_of_Premier_League_seasons",
+    "https://en.wikipedia.org/wiki/Premier_League_records_and_statistics",
+    "https://github.com/jalapic/engsoccerdata (results 1995-96 to 2024-25, tables computed, deductions applied)",
+    "https://github.com/openfootball/football.json (2022-23, 2025-26 results)",
+    "https://www.fourfourtwo.com/us/features/worst-premier-league-teams-ever-points-total",
+    "https://www.nbcsports.com/soccer/news/premier-league-relegation-history-relegated-teams-by-season-length-of-absence",
+    "https://www.olbg.com/blogs/40-point-marker-premier-league-relegation-myth",
+    "https://www.sportsmole.co.uk/football/Premier-League/2025-26/table.html",
+    "https://www.thestatszone.com/how-many-points-to-avoid-premier-league-relegation-254752"
+   ],
+   "notes": "Range changed to 1995-96..2025-26 so every season has 38 games (17th = lowest safe club). Years on screen = season END year. Tables computed from engsoccerdata/openfootball with deductions (Boro 96-97 -3, Pompey 09-10 -9, Everton/Forest 23-24 -8/-4); every value cross-checked: champions vs fbref, 17th vs OLBG list, bottom vs Wikipedia records + each season's Wikipedia page / Sports Mole. Trend picks checked: no football trend with its big day 2-4 Jan. Video 29.2s."
   }
  ]
 }

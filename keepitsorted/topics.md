@@ -9,7 +9,7 @@ This file is for the midday run. The run first checks this week's trend picks: t
 Tick a topic with [x] and the Pt or date once it's used.
 
 ## Topics
-- [ ] **Bottom of the Premier League:** the relegated bottom club's points each season, 1992–93 to 2025–26. Show Derby's 11 points in 2007–08. Chart 2: the points needed to stay up (17th place). Chart 3: the champions' points. Source: Wikipedia season pages. Hook: "DERBY GOT 11 POINTS" / "WAIT FOR THE LAST ONE..."
+- [x] (2 Jan 2027, 1995–96 to 2025–26, 38-game seasons only) **Bottom of the Premier League:** the relegated bottom club's points each season, 1992–93 to 2025–26. Show Derby's 11 points in 2007–08. Chart 2: the points needed to stay up (17th place). Chart 3: the champions' points. Source: Wikipedia season pages. Hook: "DERBY GOT 11 POINTS" / "WAIT FOR THE LAST ONE..."
 - [ ] **World Cup goals per game,** 1930–2022, every tournament (Wikipedia "FIFA World Cup records"). Chart 2: England's goals at each World Cup they played. Chart 3: the top scorer's goals per tournament, with Just Fontaine's 13 in 1958.
 - [ ] **Premier League champions' points,** 1992–93 to 2025–26. Show City's 100 in 2017–18. Chart 2: the runners-up' points. Chart 3: the title-winning margin (points gap between 1st and 2nd). Source: Wikipedia season pages.
 - [ ] **Goals per Premier League season** (total goals), 1995–96 to 2025–26, so every season has 38 games (Wikipedia). Chart 2: hat-tricks per season, only if a complete list is found. Chart 3: the Golden Boot winner's goals.
